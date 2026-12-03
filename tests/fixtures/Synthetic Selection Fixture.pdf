@@ -1,0 +1,58 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 1545 >>
+stream
+BT /F2 21 Tf 1 0 0 1 47 742 Tm (Synthetic Selection Fixture) Tj ET
+BT /F1 10 Tf 1 0 0 1 47 714 Tm (Public synthetic data for selection and translation tests.) Tj ET
+0.8 G 306 678 m 306 501 l S 0 G
+BT /F2 13 Tf 1 0 0 1 47 680 Tm (Test sequence) Tj ET
+BT /F2 13 Tf 1 0 0 1 324 680 Tm (Adjacent column) Tj ET
+BT /F1 10 Tf 1 0 0 1 47 653 Tm (A reference beacon flashes after the test starts.) Tj ET
+BT /F1 10 Tf 1 0 0 1 47 636 Tm (The monitor detects calibration drift during warmup.) Tj ET
+BT /F1 10 Tf 1 0 0 1 47 619 Tm (A sample counter clears after each test cycle.) Tj ET
+BT /F1 10 Tf 1 0 0 1 47 602 Tm (The panel displays a short message when a) Tj ET
+BT /F1 10 Tf 1 0 0 1 47 585 Tm (simulated frame arrives at the input buffer.) Tj ET
+BT /F1 10 Tf 1 0 0 1 47 568 Tm (A neutral tone marks the end of the sequence.) Tj ET
+BT /F1 10 Tf 1 0 0 1 47 551 Tm (No device or recording is used in this fixture.) Tj ET
+BT /F1 10 Tf 1 0 0 1 324 653 Tm (The neighboring column holds unrelated test text.) Tj ET
+BT /F1 10 Tf 1 0 0 1 324 636 Tm (A small indicator changes color at the next step.) Tj ET
+BT /F1 10 Tf 1 0 0 1 324 619 Tm (The simulated display uses a fixed font size.) Tj ET
+BT /F1 10 Tf 1 0 0 1 324 602 Tm (This paragraph helps detect selection bleed) Tj ET
+BT /F1 10 Tf 1 0 0 1 324 585 Tm (when text is close to the next column.) Tj ET
+BT /F1 10 Tf 1 0 0 1 324 568 Tm (Any readings shown here are fully synthetic.) Tj ET
+BT /F1 9 Tf 1 0 0 1 47 476 Tm (Generated locally from invented text. No documents, accounts or logs are included.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Title (Synthetic Selection Fixture) /Subject (Public synthetic fixture) >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+0000001992 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R /Info 7 0 R >>
+startxref
+2086
+%%EOF

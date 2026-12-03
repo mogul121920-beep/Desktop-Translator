@@ -1,0 +1,6 @@
+Tesseract .NET wrapper 5.2.0, Copyright Charles Weld, Apache-2.0.
+https://www.nuget.org/packages/Tesseract/5.2.0
+Tesseract OCR 5.2.0, Apache-2.0. https://github.com/tesseract-ocr/tesseract
+Leptonica 1.82.0, BSD-2-Clause. https://github.com/DanBloomberg/leptonica
+English model: tessdata_fast eng.traineddata, tag 4.1.0, Apache-2.0.
+https://github.com/tesseract-ocr/tessdata_fast/tree/4.1.0
